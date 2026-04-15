@@ -101,15 +101,6 @@ export default function App() {
 
       {/* Header */}
       <div style={{ marginBottom: 36 }} className="fade-up">
-        <div style={{
-          display: "inline-flex", alignItems: "center", gap: 8,
-          background: "linear-gradient(135deg, #eef2ff 0%, #faf5ff 50%, #fff7ed 100%)",
-          borderRadius: 100, padding: "6px 16px", marginBottom: 14,
-          fontSize: 12, fontWeight: 600, color: "#6366f1", letterSpacing: "0.02em",
-        }}>
-          <span style={{ width: 6, height: 6, borderRadius: "50%", background: "#6366f1" }} />
-          Opportunity cost calculator
-        </div>
         <h1 style={{
           fontSize: 32, fontWeight: 800, letterSpacing: "-0.035em", margin: "0 0 6px",
           background: "linear-gradient(135deg, #4f46e5 0%, #7c3aed 40%, #c026d3 100%)",
@@ -119,7 +110,7 @@ export default function App() {
           What if you invested it instead?
         </h1>
         <p style={{ fontSize: 15, color: "#9ca3af", margin: 0, fontWeight: 450 }}>
-          Enter what you're about to spend. See what it could grow to.
+          Enter what you're about to spend. 
         </p>
       </div>
 
@@ -361,7 +352,7 @@ export default function App() {
         fontSize: 11, color: "#d1d5db", textAlign: "center", lineHeight: 1.7,
         maxWidth: 440, margin: "0 auto", fontWeight: 450,
       }}>
-        Based on historical average annual returns. ASX 200 and Aussie Bonds sourced from Vanguard/Bloomberg AusBond indices. Past performance doesn't guarantee future results. Not financial advice.
+        Based on historical average annual returns. ASX 200 and Aussie Bonds sourced from Vanguard/Bloomberg AusBond indices. Past performance doesn't guarantee future results. This is not financial advice.
       </p>
     </div>
   );
